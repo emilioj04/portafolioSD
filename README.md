@@ -23,7 +23,7 @@ portafolioSD/
 ├── ape_05/  MQTT y sensores IoT
 ├── ape_06/  Evidencia en video
 ├── ape_07/  Análisis comparativo de algoritmos de sincronización
-├── ape_08/  Sincronización de relojes — desarrollo local pendiente
+├── ape_08/  Sincronización de relojes — incluido
 ├── ape_09/  Exclusión mutua distribuida
 └── README.md
 ```
