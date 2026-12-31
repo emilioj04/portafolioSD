@@ -39,7 +39,7 @@ portafolioSD/
 | [ape_05](./ape_05/) | MQTT y sensores IoT | Broker Mosquitto y simulador de GPS, temperatura y combustible | Ejecutable |
 | [ape_06](./ape_06/) | Evidencia APE 5 y 6 | README con enlace oficial de YouTube; el MP4 local no se publica | Evidencia |
 | [ape_07](./ape_07/) | Análisis comparativo de algoritmos de sincronización | PDF con investigación sobre concurrencia, exclusión mutua, Peterson, Dekker, semáforos, monitores, mutex, spinlocks, Lamport y Ricart-Agrawala | Reporte PDF |
-| ape_08 | Sincronización de relojes | Cristian, Berkeley, Lamport y vectores de tiempo, análisis con Wireshark y cinco nodos simulados | Desarrollo local pendiente |
+| [ape_08](./ape_08/) | Sincronización de relojes | Cristian, Berkeley, Lamport y vectores de tiempo, análisis con Wireshark y cinco nodos simulados | Ejecutable local |
 | [ape_09](./ape_09/) | Exclusión mutua distribuida | Simulación de servidor centralizado, Ricart-Agrawala simplificado y anillo de token | Ejecutable |
 
 ## APE 01 — Arquitecturas
@@ -97,13 +97,10 @@ La guía de la práctica 8 trabaja cuatro algoritmos:
 - Vectores de tiempo: vector de cinco posiciones para detectar concurrencia.
 
 La práctica requiere cinco laptops/PCs, switch LAN, IPs estáticas, Python,
-Sockets y Wireshark. Para desarrollo en una sola computadora, el APE 08 se
-implementará localmente con cinco nodos lógicos, diferentes puertos y
-localhost. Cada nodo representará una laptop virtual. La captura de Wireshark
-se realizará sobre la interfaz loopback/Npcap y se generarán archivos `.pcap`
-para Cristian, Berkeley, Lamport y Vectores.
-
-El APE 08 está en desarrollo local y no se publica todavía.
+Sockets y Wireshark. La versión publicada usa cinco nodos lógicos en una sola
+computadora, diferentes puertos y localhost. Cada nodo representa una laptop
+virtual. Las capturas `.pcap` están disponibles para Cristian, Berkeley,
+Lamport y Vectores.
 
 ## APE 09 — Exclusión mutua
 
